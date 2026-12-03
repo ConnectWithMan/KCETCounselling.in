@@ -9,6 +9,7 @@
     // 1. URL resolution (Clean URLs without .html)
     const urls = {
         home: '/',
+        colleges: '/colleges',
         predictor: '/college-predictor',
         cutoff: '/cutoff',
         exam: '/exam',
@@ -36,6 +37,7 @@
                 <!-- Desktop & Mobile Navigation Menu with Organized Dropdowns -->
                 <nav class="nav-menu" id="navMenu" aria-label="Main Navigation">
                     <a href="${urls.home}" class="nav-link">Home</a>
+                    <a href="${urls.colleges}" class="nav-link">Colleges</a>
                     <a href="${urls.cutoff}" class="nav-link">Cutoff</a>
 
                     <!-- Dropdown 1: Counselling -->
