@@ -1788,6 +1788,153 @@
                 font-size: 1.6rem;
             }
         }
+
+        /* -------------------------------------------------------------
+           INTER-LINKING CTA & GUIDANCE HUB STYLES
+           ------------------------------------------------------------- */
+        .section-cta-wrap {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 2.25rem;
+        }
+
+        .section-link-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.75rem 1.4rem;
+            background: #ffffff;
+            border: 1px solid var(--slate-border);
+            border-radius: var(--radius-sm);
+            color: var(--navy-dark);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 600;
+            box-shadow: var(--shadow-xs);
+            transition: var(--transition);
+        }
+
+        .section-link-btn:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+            box-shadow: var(--shadow-sm);
+            transform: translateY(-2px);
+        }
+
+        .section-link-btn.btn-accent {
+            background: var(--primary);
+            color: #ffffff !important;
+            border-color: var(--primary);
+        }
+
+        .section-link-btn.btn-accent:hover {
+            background: var(--primary-hover, #1e40af);
+            color: #ffffff !important;
+        }
+
+        .card-inline-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--primary);
+            text-decoration: none;
+            margin-top: 0.5rem;
+            transition: var(--transition);
+        }
+
+        .card-inline-link:hover {
+            color: var(--primary-hover, #1e40af);
+            text-decoration: underline;
+        }
+
+        .resources-hub-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 1.25rem;
+            margin-top: 2rem;
+        }
+
+        .resource-hub-card {
+            background: #ffffff;
+            border: 1px solid var(--slate-border);
+            border-radius: var(--radius-md);
+            padding: 1.5rem 1.25rem;
+            text-decoration: none;
+            display: flex;
+            flex-direction: column;
+            box-shadow: var(--shadow-xs);
+            transition: var(--transition);
+            min-width: 0;
+        }
+
+        .resource-hub-card:hover {
+            transform: translateY(-3px);
+            border-color: var(--primary);
+            box-shadow: var(--shadow-card);
+        }
+
+        .resource-hub-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: var(--radius-sm);
+            background: var(--primary-light);
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.25rem;
+            margin-bottom: 0.85rem;
+        }
+
+        .resource-hub-title {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--navy-dark);
+            margin-bottom: 0.35rem;
+            line-height: 1.3;
+        }
+
+        .resource-hub-desc {
+            font-size: 0.82rem;
+            color: var(--slate-text-muted);
+            line-height: 1.55;
+            margin-bottom: 0.75rem;
+            flex-grow: 1;
+        }
+
+        .resource-hub-arrow {
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+            gap: 0.35rem;
+        }
+
+        @media (max-width: 992px) {
+            .resources-hub-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 640px) {
+            .resources-hub-grid {
+                grid-template-columns: minmax(0, 1fr);
+            }
+
+            .section-cta-wrap {
+                flex-direction: column;
+            }
+
+            .section-link-btn {
+                width: 100%;
+                justify-content: center;
+            }
+        }
     </style>
 </head>
 
@@ -1963,6 +2110,15 @@
                             with <strong>39.99%</strong> in PCM is legally ineligible (mandatory threshold is 40.00%).
                         </p>
                     </div>
+                </div>
+
+                <div class="section-cta-wrap">
+                    <a href="/registration" class="section-link-btn btn-accent">
+                        <i class="fas fa-clipboard-check"></i> Step-by-Step KCET 2027 Registration Guide &rarr;
+                    </a>
+                    <a href="/documents" class="section-link-btn">
+                        <i class="fas fa-folder-open"></i> Mandatory Study &amp; RD Documents Checklist &rarr;
+                    </a>
                 </div>
             </div>
         </section>
@@ -2403,6 +2559,15 @@
                         </tbody>
                     </table>
                 </div>
+
+                <div class="section-cta-wrap">
+                    <a href="/exam" class="section-link-btn">
+                        <i class="fas fa-graduation-cap"></i> KCET Exam Pattern &amp; 50:50 Merit Formula &rarr;
+                    </a>
+                    <a href="/college-predictor" class="section-link-btn btn-accent">
+                        <i class="fas fa-wand-magic-sparkles"></i> Predict Colleges by Rank &amp; Category &rarr;
+                    </a>
+                </div>
             </div>
         </section>
 
@@ -2484,6 +2649,15 @@
                         Without this counter-signature and official seal, KEA will reject the document during
                         verification.
                     </p>
+                </div>
+
+                <div class="section-cta-wrap">
+                    <a href="/documents" class="section-link-btn">
+                        <i class="fas fa-file-shield"></i> Study Certificate &amp; BEO Counter-Signature Guide &rarr;
+                    </a>
+                    <a href="/reservation" class="section-link-btn">
+                        <i class="fas fa-id-card-clip"></i> Rural 15%, Kannada 5% &amp; 371(J) Quotas &rarr;
+                    </a>
                 </div>
             </div>
         </section>
@@ -2907,13 +3081,103 @@
                         <div class="progress-bar-fill" id="readinessBar"></div>
                     </div>
                 </div>
+
+                <div class="section-cta-wrap">
+                    <a href="/documents" class="section-link-btn">
+                        <i class="fas fa-folder-open"></i> Complete KEA Document Verification Checklist &rarr;
+                    </a>
+                    <a href="/counselling" class="section-link-btn btn-accent">
+                        <i class="fas fa-arrows-split-up-and-left"></i> Secret Key &amp; Option Entry Counselling Guide &rarr;
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             RELATED GUIDANCE HUB
+             ========================================================= -->
+        <section class="section" id="guidance-hub">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Explore Related KCET 2027 Guides &amp; Tools</h2>
+                    <p class="section-subtitle">
+                        Once you confirm your eligibility clause, proceed through online registration, document
+                        verification, quota rules, and college selection tools.
+                    </p>
+                </div>
+
+                <div class="resources-hub-grid">
+                    <a href="/registration" class="resource-hub-card">
+                        <div class="resource-hub-icon"><i class="fas fa-clipboard-check"></i></div>
+                        <div class="resource-hub-title">Registration Walkthrough</div>
+                        <div class="resource-hub-desc">Step-by-step KEA portal form submission, SATS linking, fee
+                            calculator &amp; image specs.</div>
+                        <div class="resource-hub-arrow">Registration Guide &rarr;</div>
+                    </a>
+
+                    <a href="/documents" class="resource-hub-card">
+                        <div class="resource-hub-icon"><i class="fas fa-folder-open"></i></div>
+                        <div class="resource-hub-title">Documents Required</div>
+                        <div class="resource-hub-desc">7-year study certificates, BEO counter-signatures, Form 1/2
+                            formats &amp; Nadakacheri RD validation.</div>
+                        <div class="resource-hub-arrow">View Checklist &rarr;</div>
+                    </a>
+
+                    <a href="/reservation" class="resource-hub-card">
+                        <div class="resource-hub-icon"><i class="fas fa-id-card-clip"></i></div>
+                        <div class="resource-hub-title">Reservation &amp; Quotas</div>
+                        <div class="resource-hub-desc">GM, 2A, 2B, 3A, 3B, SC, ST, 15% Rural, 5% Kannada Medium,
+                            Article 371(J) &amp; SNQ waiver.</div>
+                        <div class="resource-hub-arrow">Check Quotas &rarr;</div>
+                    </a>
+
+                    <a href="/exam" class="resource-hub-card">
+                        <div class="resource-hub-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <div class="resource-hub-title">Exam Pattern &amp; Syllabus</div>
+                        <div class="resource-hub-desc">PCM 180-mark structure, OMR rules, Kannada language test &amp;
+                            50:50 composite normalization.</div>
+                        <div class="resource-hub-arrow">Exam Guide &rarr;</div>
+                    </a>
+
+                    <a href="/counselling" class="resource-hub-card">
+                        <div class="resource-hub-icon"><i class="fas fa-list-ol"></i></div>
+                        <div class="resource-hub-title">Counselling &amp; Option Entry</div>
+                        <div class="resource-hub-desc">Mock allotment, Choice 1/2/3/4 seat rules, fee challan &amp;
+                            college reporting protocols.</div>
+                        <div class="resource-hub-arrow">Counselling Guide &rarr;</div>
+                    </a>
+
+                    <a href="/colleges" class="resource-hub-card">
+                        <div class="resource-hub-icon"><i class="fas fa-building-columns"></i></div>
+                        <div class="resource-hub-title">KCET Colleges List (221)</div>
+                        <div class="resource-hub-desc">Official KEA college codes (E001–E309), 100 branch codes &amp;
+                            Aided vs Unaided dual codes.</div>
+                        <div class="resource-hub-arrow">Browse Colleges &rarr;</div>
+                    </a>
+
+                    <a href="/cutoff" class="resource-hub-card">
+                        <div class="resource-hub-icon"><i class="fas fa-chart-line"></i></div>
+                        <div class="resource-hub-title">KCET Cutoff Matrix</div>
+                        <div class="resource-hub-desc">Round 1, Round 2, Extended Round &amp; SNQ closing ranks across
+                            Karnataka engineering colleges.</div>
+                        <div class="resource-hub-arrow">Search Cutoffs &rarr;</div>
+                    </a>
+
+                    <a href="/college-predictor" class="resource-hub-card">
+                        <div class="resource-hub-icon"><i class="fas fa-wand-magic-sparkles"></i></div>
+                        <div class="resource-hub-title">College Predictor 2027</div>
+                        <div class="resource-hub-desc">Estimate college admission chances across RVCE, BMSCE, MSRIT &amp;
+                            220+ colleges by rank.</div>
+                        <div class="resource-hub-arrow">Predict Colleges &rarr;</div>
+                    </a>
+                </div>
             </div>
         </section>
 
         <!-- =========================================================
              SECTION 9: FREQUENTLY ASKED QUESTIONS (FAQS)
              ========================================================= -->
-        <section class="section" id="faqs">
+        <section class="section section-alt" id="faqs">
             <div class="container">
                 <div class="section-header">
                     <h2 class="section-title">Frequently Asked Questions — KCET 2027 Eligibility</h2>
@@ -3102,7 +3366,8 @@
                             </p>
                             <p>
                                 For state board schools, the BEO counter-signature is required. KEA will not accept
-                                un-countersigned study certificates.
+                                un-countersigned study certificates. <a href="/documents" class="card-inline-link"><i
+                                        class="fas fa-arrow-right"></i> See Study Certificate &amp; BEO Formats</a>
                             </p>
                         </div>
                     </div>
@@ -3193,7 +3458,8 @@
                                 (such as from Clause A to Clause B or Clause C) requires submitting a physical
                                 representation with original supporting evidence
                                 directly to the KEA Executive Director at the Bengaluru headquarters during document
-                                verification.
+                                verification. <a href="/registration" class="card-inline-link"><i
+                                        class="fas fa-arrow-right"></i> View Application &amp; Correction Rules</a>
                             </p>
                         </div>
                     </div>

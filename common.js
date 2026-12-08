@@ -11,6 +11,7 @@
         home: '/',
         colleges: '/colleges',
         predictor: '/college-predictor',
+        rankPredictor: '/rank-predictor',
         cutoff: '/cutoff',
         exam: '/exam',
         counselling: '/counselling',
@@ -80,6 +81,10 @@
                             <a href="${urls.exam}" class="dropdown-link" role="menuitem">
                                 <div class="dropdown-icon-box"><i class="fas fa-graduation-cap"></i></div>
                                 <span class="dropdown-title">KCET Exam Pattern</span>
+                            </a>
+                            <a href="${urls.rankPredictor}" class="dropdown-link" role="menuitem">
+                                <div class="dropdown-icon-box"><i class="fas fa-calculator"></i></div>
+                                <span class="dropdown-title">KCET Rank Predictor</span>
                             </a>
                         </div>
                     </div>
